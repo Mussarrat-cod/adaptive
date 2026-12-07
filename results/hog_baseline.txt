@@ -1,0 +1,1 @@
+[baseline] hogs=6 total_hog_cpu_seconds=53.09

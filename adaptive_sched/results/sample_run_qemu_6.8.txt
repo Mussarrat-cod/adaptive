@@ -1,0 +1,45 @@
+Booting from ROM..c[?7l[2J== kernel 6.8.0-151-generic, cpus: 2
+== BASELINE (no module): 6 hogs
+hog nice values:       7 0 
+[baseline] samples=358 (period=10ms, work=3ms)
+  wake latency (us): avg=1869 p50=1774 p95=5263 p99=7685 max=8228
+  stall        (us): avg=9359 p50=9014 p95=13055 p99=17781 max=24871
+[baseline] hogs=6 total_hog_cpu_seconds=30.67
+== LOAD MODULE
+insmod OK
+== ADAPTIVE: 6 hogs
+hog nice values:       1 0       6 19 
+[adaptive] samples=583 (period=10ms, work=3ms)
+  wake latency (us): avg=487 p50=236 p95=2029 p99=4100 max=7733
+  stall        (us): avg=726 p50=280 p95=2728 p99=4902 max=10233
+adaptive_sched: enabled
+online_cpus=2  hog_candidates=6  contended=yes
+samples=26  throttled_now=6  total_throttled=6  total_restored=0
+params: sample_ms=500 hog_pct=90 release_pct=50 vcsw_max=3 confirm=2 throttle_nice=19
+
+  PID  COMM             NICE(orig->now)
+  118  hog              0 -> 19
+  121  hog              0 -> 19
+  119  hog              0 -> 19
+  122  hog              0 -> 19
+  120  hog              0 -> 19
+  123  hog              0 -> 19
+[adaptive] hogs=6 total_hog_cpu_seconds=29.95
+[   19.181086] adaptive_sched: loading out-of-tree module taints kernel.
+[   19.181389] adaptive_sched: module verification failed: signature and/or required key missing - tainting kernel
+[   19.200234] adaptive_sched: loaded (2 CPUs online)
+[   21.723952] adaptive_sched: THROTTLE pid=118 comm=hog runnable=99% nice 0 -> 19
+[   21.724113] adaptive_sched: THROTTLE pid=119 comm=hog runnable=99% nice 0 -> 19
+[   21.724137] adaptive_sched: THROTTLE pid=120 comm=hog runnable=99% nice 0 -> 19
+[   21.724163] adaptive_sched: THROTTLE pid=121 comm=hog runnable=100% nice 0 -> 19
+[   21.724181] adaptive_sched: THROTTLE pid=122 comm=hog runnable=100% nice 0 -> 19
+[   21.724197] adaptive_sched: THROTTLE pid=123 comm=hog runnable=100% nice 0 -> 19
+== RESTORE-ON-UNLOAD TEST
+before rmmod:       1 0       6 19 
+rmmod OK
+after rmmod:        7 0 
+[   40.365980] adaptive_sched: RESTORE  pid=148 comm=hog nice -> 0 (module unloaded)
+[   40.365995] adaptive_sched: RESTORE  pid=149 comm=hog nice -> 0 (module unloaded)
+[   40.366810] adaptive_sched: unloaded
+== DONE
+[   48.356772] reboot: Power down

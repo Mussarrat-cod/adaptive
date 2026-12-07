@@ -1,0 +1,12 @@
+adaptive_sched: enabled
+online_cpus=2  hog_candidates=6  contended=yes
+samples=53  throttled_now=6  total_throttled=6  total_restored=0
+params: sample_ms=500 hog_pct=90 release_pct=50 vcsw_max=3 confirm=2 throttle_nice=19
+
+  PID  COMM             NICE(orig->now)
+ 4875  hog              0 -> 19
+ 4873  hog              0 -> 19
+ 4876  hog              0 -> 19
+ 4874  hog              0 -> 19
+ 4877  hog              0 -> 19
+ 4872  hog              0 -> 19

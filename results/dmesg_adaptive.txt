@@ -1,0 +1,40 @@
+[ 1394.784048] adaptive_sched: THROTTLE pid=940 comm=hog runnable=99% nice 0 -> 19
+[ 1394.784076] adaptive_sched: THROTTLE pid=941 comm=hog runnable=100% nice 0 -> 19
+[ 1394.784078] adaptive_sched: THROTTLE pid=942 comm=hog runnable=99% nice 0 -> 19
+[ 1394.784080] adaptive_sched: THROTTLE pid=943 comm=hog runnable=100% nice 0 -> 19
+[ 1394.784083] adaptive_sched: THROTTLE pid=944 comm=hog runnable=100% nice 0 -> 19
+[ 1394.784084] adaptive_sched: THROTTLE pid=945 comm=hog runnable=99% nice 0 -> 19
+[ 1802.522771] adaptive_sched: RESTORE  pid=940 comm=hog nice -> 0 (module unloaded)
+[ 1802.522787] adaptive_sched: RESTORE  pid=941 comm=hog nice -> 0 (module unloaded)
+[ 1802.522802] adaptive_sched: RESTORE  pid=942 comm=hog nice -> 0 (module unloaded)
+[ 1802.522804] adaptive_sched: RESTORE  pid=943 comm=hog nice -> 0 (module unloaded)
+[ 1802.522806] adaptive_sched: RESTORE  pid=944 comm=hog nice -> 0 (module unloaded)
+[ 1802.522808] adaptive_sched: RESTORE  pid=945 comm=hog nice -> 0 (module unloaded)
+[ 1802.525048] adaptive_sched: unloaded
+[ 1850.576211] adaptive_sched: loaded (2 CPUs online)
+[ 1852.086624] adaptive_sched: THROTTLE pid=940 comm=hog runnable=99% nice 0 -> 19
+[ 1852.086632] adaptive_sched: THROTTLE pid=941 comm=hog runnable=100% nice 0 -> 19
+[ 1852.086635] adaptive_sched: THROTTLE pid=942 comm=hog runnable=99% nice 0 -> 19
+[ 1852.086637] adaptive_sched: THROTTLE pid=943 comm=hog runnable=100% nice 0 -> 19
+[ 1852.086638] adaptive_sched: THROTTLE pid=944 comm=hog runnable=99% nice 0 -> 19
+[ 1852.086640] adaptive_sched: THROTTLE pid=945 comm=hog runnable=98% nice 0 -> 19
+[ 1853.093629] adaptive_sched: THROTTLE pid=4812 comm=hog runnable=100% nice 0 -> 19
+[ 1853.093683] adaptive_sched: THROTTLE pid=4813 comm=hog runnable=100% nice 0 -> 19
+[ 1853.093687] adaptive_sched: THROTTLE pid=4814 comm=hog runnable=100% nice 0 -> 19
+[ 1853.093689] adaptive_sched: THROTTLE pid=4815 comm=hog runnable=98% nice 0 -> 19
+[ 1853.093691] adaptive_sched: THROTTLE pid=4816 comm=hog runnable=100% nice 0 -> 19
+[ 1853.093693] adaptive_sched: THROTTLE pid=4817 comm=hog runnable=100% nice 0 -> 19
+[ 1879.598726] adaptive_sched: RESTORE  pid=940 comm=hog nice -> 0 (module unloaded)
+[ 1879.598736] adaptive_sched: RESTORE  pid=941 comm=hog nice -> 0 (module unloaded)
+[ 1879.598738] adaptive_sched: RESTORE  pid=942 comm=hog nice -> 0 (module unloaded)
+[ 1879.598741] adaptive_sched: RESTORE  pid=943 comm=hog nice -> 0 (module unloaded)
+[ 1879.598745] adaptive_sched: RESTORE  pid=944 comm=hog nice -> 0 (module unloaded)
+[ 1879.598747] adaptive_sched: RESTORE  pid=945 comm=hog nice -> 0 (module unloaded)
+[ 1879.598956] adaptive_sched: unloaded
+[ 2044.376059] adaptive_sched: loaded (2 CPUs online)
+[ 2046.893042] adaptive_sched: THROTTLE pid=4872 comm=hog runnable=99% nice 0 -> 19
+[ 2046.893065] adaptive_sched: THROTTLE pid=4873 comm=hog runnable=100% nice 0 -> 19
+[ 2046.893069] adaptive_sched: THROTTLE pid=4874 comm=hog runnable=99% nice 0 -> 19
+[ 2046.893071] adaptive_sched: THROTTLE pid=4875 comm=hog runnable=99% nice 0 -> 19
+[ 2046.893073] adaptive_sched: THROTTLE pid=4876 comm=hog runnable=99% nice 0 -> 19
+[ 2046.893075] adaptive_sched: THROTTLE pid=4877 comm=hog runnable=100% nice 0 -> 19

@@ -1,0 +1,48 @@
+to check the hog :
+
+watch -n0.2 'ps -C hog -o pid,psr,stat,ni,pcpu,comm'
+
+ps to check
+
+
+ ./hog 6 &
+./lat 10 10 3 before - | tee before.txt
+
+ lsmod | grep adaptive_sched 
+
+ sudo insmod adaptive_sched.ko
+
+  ./lat 10 10 3 after - | tee after.txt
+
+  sudo rmmod adaptive_sched
+
+ssh -p 2222 mussarrat@localhost
+
+
+./hog 6 & ./lat 20 10 3 sudo pkill hog
+
+cd /mnt/d/os-starter/vm
+qemu-system-x86_64 -enable-kvm -m 2048 -smp 2 \
+  -drive file=ubuntu.qcow2,if=virtio,cache=unsafe \
+  -nic user,hostfwd=tcp::2222-:22
+
+  sudo ./run_experiment.sh
+
+
+Every 500 ms a background worker walks every process and reads three counters the kernel already keeps for each task:
+
+time spent running (sum_exec_runtime),
+time spent waiting for a CPU (run_delay),
+number of voluntary sleeps (nvcsw).
+
+vmstat 1 5
+top -bn1 | head -5
+
+watch -n 1 "ps -eo pid,ni,pri,psr,stat,pcpu,comm --sort=ni | grep -E 'PID|lat|hog'"
+
+Number	        Formula	                    What it captures
+wake latency	woke − target	            waiting for a CPU at the start
+stall	        (done − target) − work	    that wait, plus any waiting during the work
+
+
+cat /proc/adaptive_sched    
